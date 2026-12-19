@@ -21,9 +21,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0135-candy](https://github.com/nk7488184-svg/LEETCODE/tree/master/0135-candy) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nk7488184-svg/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nk7488184-svg/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Greedy
+|  |
+| ------- |
+| [0135-candy](https://github.com/nk7488184-svg/LEETCODE/tree/master/0135-candy) |
 <!---LeetCode Topics End-->
