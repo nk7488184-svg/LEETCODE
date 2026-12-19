@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/nk7488184-svg/LEETCODE/tree/master/0058-length-of-last-word) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nk7488184-svg/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Math
 |  |
 | ------- |
@@ -17,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/nk7488184-svg/LEETCODE/tree/master/0069-sqrtx) |
+## Array
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nk7488184-svg/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nk7488184-svg/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
